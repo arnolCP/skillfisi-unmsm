@@ -1,3 +1,6 @@
+import logging
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from routers import (
@@ -9,16 +12,43 @@ from routers import (
     teacher_reviews,
 )
 
+logger = logging.getLogger(__name__)
+
+# Frontend local: siempre permitido, también en staging.
+LOCAL_FRONTEND_ORIGINS = ("http://localhost:3000", "http://127.0.0.1:3000")
+
+
+def cors_allowed_origins(raw: str | None = None) -> list[str]:
+    """Dominios autorizados por CORS: el frontend local más los de CORS_ALLOWED_ORIGINS.
+
+    CORS_ALLOWED_ORIGINS lleva los dominios separados por comas (por ejemplo, la URL del
+    frontend en Vercel). Se ignora "*" porque la API acepta credenciales: solo dominios conocidos.
+    """
+    if raw is None:
+        raw = os.getenv("CORS_ALLOWED_ORIGINS", "")
+    origins = list(LOCAL_FRONTEND_ORIGINS)
+    for item in raw.split(","):
+        origin = item.strip().rstrip("/").lower()
+        if not origin:
+            continue
+        if not origin.startswith(("http://", "https://")):
+            logger.warning("CORS_ALLOWED_ORIGINS: se ignora %r (debe empezar con https:// o http://).", origin)
+            continue
+        if origin not in origins:
+            origins.append(origin)
+    return origins
+
+
 app = FastAPI(
     title="SkillFISI API - UNMSM",
     description="API REST para Gestión de Portafolios Académicos, Extracción IA, Validación Docente, Portafolio Público y Panel Analítico Gerencial (FISI - UNMSM)",
     version="2.2.0",
 )
 
-# Configuración CORS
+# Configuración CORS (dominios del frontend en CORS_ALLOWED_ORIGINS, ver backend/.env.example)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000", "*"],
+    allow_origins=cors_allowed_origins(),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

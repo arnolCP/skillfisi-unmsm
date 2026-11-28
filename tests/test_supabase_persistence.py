@@ -4,6 +4,7 @@ El modo local aplica las mismas restricciones que database/02_sprint2_migration.
 database/04_sprint3_portfolio.sql y database/05_sprint4_analytics_views.sql, y devuelve
 las mismas filas que sus vistas, así que estas pruebas validan las reglas del flujo y las
 métricas del panel de autoridades sin conectarse a Supabase.
+Al final se prueba la configuración de CORS de main.py para el despliegue en staging (Fase 4.0).
 """
 
 import hashlib
@@ -15,7 +16,10 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.testclient import TestClient
 
+import main
 from services import supabase_client as sc
 from services.quality_metrics import meets_teacher_time_target, teacher_active_time_seconds
 
@@ -1390,3 +1394,49 @@ def test_supabase_mode_returns_the_same_results_as_local_mode(analytics_data, mo
 
     assert [function(**filters) for function in functions] == expected
     assert not any(name == "eq" and args[0] == "course_name" for name, args, _ in calls)
+
+
+# ---------------------------------------------------------------------------
+# Staging (Fase 4.0): dominios autorizados por CORS en main.py
+# ---------------------------------------------------------------------------
+STAGING_FRONTEND = "https://skillfisi-staging.vercel.app"
+LOCAL_ORIGINS = list(main.LOCAL_FRONTEND_ORIGINS)
+
+
+@pytest.mark.parametrize(
+    "raw, expected",
+    [
+        ("", LOCAL_ORIGINS),
+        (f" {STAGING_FRONTEND}/ , https://Otro.Example.com,", [*LOCAL_ORIGINS, STAGING_FRONTEND, "https://otro.example.com"]),
+        ("http://localhost:3000,*,skillfisi.vercel.app", LOCAL_ORIGINS),
+    ],
+)
+def test_cors_origins_always_include_localhost_and_never_wildcard(raw, expected):
+    assert main.cors_allowed_origins(raw) == expected
+
+
+def test_cors_origins_are_read_from_environment(monkeypatch):
+    monkeypatch.setenv("CORS_ALLOWED_ORIGINS", STAGING_FRONTEND)
+
+    assert main.cors_allowed_origins() == [*LOCAL_ORIGINS, STAGING_FRONTEND]
+
+
+def test_cors_middleware_answers_only_known_origins_with_credentials():
+    [cors] = [middleware for middleware in main.app.user_middleware if middleware.cls is CORSMiddleware]
+    assert "*" not in cors.kwargs["allow_origins"]
+    assert "http://localhost:3000" in cors.kwargs["allow_origins"]
+    assert cors.kwargs["allow_credentials"] is True
+
+    preflight = {"Access-Control-Request-Method": "GET"}
+    with TestClient(main.app) as http:
+        allowed = http.options("/", headers={"Origin": "http://localhost:3000", **preflight})
+        foreign_preflight = http.options("/", headers={"Origin": "https://sitio-ajeno.example", **preflight})
+        foreign_request = http.get("/", headers={"Origin": "https://sitio-ajeno.example"})
+
+    assert allowed.status_code == 200
+    assert allowed.headers["access-control-allow-origin"] == "http://localhost:3000"
+    assert allowed.headers["access-control-allow-credentials"] == "true"
+    assert foreign_preflight.status_code == 400
+    assert "access-control-allow-origin" not in foreign_preflight.headers
+    assert foreign_request.status_code == 200
+    assert "access-control-allow-origin" not in foreign_request.headers
