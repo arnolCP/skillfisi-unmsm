@@ -190,7 +190,8 @@ def _technology_set(labels):
 
 
 def _evaluate_dataset(extract):
-    cases = json.loads(GOLDEN_DATASET.read_text(encoding="utf-8"))
+    all_cases = json.loads(GOLDEN_DATASET.read_text(encoding="utf-8"))
+    cases = [case for case in all_cases if "id" in case]
     assert len(cases) == len({case["id"] for case in cases}) == 10
     results = []
     for case in cases:

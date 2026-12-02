@@ -115,7 +115,7 @@ class LLMAdapterService:
     def __init__(self):
         self.api_key = os.getenv("LLM_API_KEY", "")
         self.provider = os.getenv("LLM_PROVIDER", "gemini")
-        self.model = os.getenv("LLM_MODEL", "gemini-2.0-flash")
+        self.model = os.getenv("LLM_MODEL", "gemini-3.8-flash")
         self.max_chars = 12000
         self._cache: Dict[str, Dict[str, Any]] = {}
         self._cache_stats = {"hits": 0, "misses": 0, "total_requests": 0}

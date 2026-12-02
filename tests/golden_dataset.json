@@ -2,8 +2,20 @@
   {
     "id": "inventario-web",
     "category": "web",
+    "project_id": "PRJ-01",
+    "title": "Sistema Web de Inventario de Laboratorios FISI",
+    "course_name": "Desarrollo de Sistemas Web",
+    "cycle": "6",
+    "semester": "2026-2",
     "evidence_text": "README: El inventario usa TypeScript en Next.js y Tailwind CSS. El archivo compose levanta PostgreSQL y Docker empaqueta la aplicación.",
     "expected_technologies": [
+      "TypeScript",
+      "Next.js",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "expected_tech_stack": [
       "TypeScript",
       "Next.js",
       "Tailwind CSS",
@@ -14,8 +26,18 @@
   {
     "id": "clasificador-residuos",
     "category": "ia",
+    "project_id": "PRJ-02",
+    "title": "Clasificador Automático de Residuos Sólidos en Campus",
+    "course_name": "Inteligencia Artificial",
+    "cycle": "8",
+    "semester": "2026-2",
     "evidence_text": "Notebook: import pandas as pd; from sklearn.ensemble import RandomForestClassifier. El entrenamiento en Python consolida etiquetas y compara modelos.",
     "expected_technologies": [
+      "Python",
+      "pandas",
+      "scikit-learn"
+    ],
+    "expected_tech_stack": [
       "Python",
       "pandas",
       "scikit-learn"
@@ -24,8 +46,18 @@
   {
     "id": "turnos-mobile",
     "category": "movil",
+    "project_id": "PRJ-03",
+    "title": "App Móvil de Gestión de Turnos de Atención Académica",
+    "course_name": "Desarrollo de Sistemas Móviles",
+    "cycle": "8",
+    "semester": "2026-2",
     "evidence_text": "pubspec.yaml declara Flutter y firebase_auth. El código Dart autentica estudiantes mediante Firebase Authentication. Kotlin figura como alternativa descartada.",
     "expected_technologies": [
+      "Flutter",
+      "Dart",
+      "Firebase Authentication"
+    ],
+    "expected_tech_stack": [
       "Flutter",
       "Dart",
       "Firebase Authentication"
@@ -34,8 +66,20 @@
   {
     "id": "invernadero-iot",
     "category": "iot",
+    "project_id": "PRJ-04",
+    "title": "Monitoreo Ambiental IoT para Invernadero Experimental",
+    "course_name": "Sistemas Embebidos e IoT",
+    "cycle": "7",
+    "semester": "2026-2",
     "evidence_text": "El ESP32 mide humedad. El firmware está escrito en C++ con Arduino y publica lecturas mediante el cliente Eclipse Paho en un canal MQTT.",
     "expected_technologies": [
+      "ESP32",
+      "C++",
+      "Arduino",
+      "Eclipse Paho",
+      "MQTT"
+    ],
+    "expected_tech_stack": [
       "ESP32",
       "C++",
       "Arduino",
@@ -46,8 +90,19 @@
   {
     "id": "pipeline-cloud",
     "category": "cloud",
+    "project_id": "PRJ-05",
+    "title": "Pipeline Serverless CI/CD para Analítica Académica",
+    "course_name": "Computación en la Nube",
+    "cycle": "8",
+    "semester": "2026-2",
     "evidence_text": "El pipeline de GitHub Actions ejecuta Terraform para aprovisionar AWS Lambda y Amazon S3. GitHub Actions también ejecuta las pruebas antes del despliegue.",
     "expected_technologies": [
+      "GitHub Actions",
+      "Terraform",
+      "AWS Lambda",
+      "Amazon S3"
+    ],
+    "expected_tech_stack": [
       "GitHub Actions",
       "Terraform",
       "AWS Lambda",
@@ -57,8 +112,19 @@
   {
     "id": "biblioteca-datos",
     "category": "base-de-datos",
+    "project_id": "PRJ-06",
+    "title": "Sistema Transaccional de Préstamos Bibliotecarios",
+    "course_name": "Base de Datos II",
+    "cycle": "5",
+    "semester": "2026-2",
     "evidence_text": "La biblioteca guarda préstamos en SQLite. Las migraciones se ejecutan mediante SQLAlchemy y la API de consultas se implementa con Flask y Python.",
     "expected_technologies": [
+      "SQLite",
+      "SQLAlchemy",
+      "Flask",
+      "Python"
+    ],
+    "expected_tech_stack": [
       "SQLite",
       "SQLAlchemy",
       "Flask",
@@ -68,8 +134,20 @@
   {
     "id": "matricula-web",
     "category": "web",
+    "project_id": "PRJ-07",
+    "title": "Plataforma Web de Simulación de Matrícula Universitaria",
+    "course_name": "Desarrollo de Sistemas Web",
+    "cycle": "6",
+    "semester": "2026-2",
     "evidence_text": "package.json: react, vite y typescript. La API de matrícula utiliza Java con Spring Boot. Redis se evaluó y no se incorporó.",
     "expected_technologies": [
+      "React",
+      "Vite",
+      "TypeScript",
+      "Java",
+      "Spring Boot"
+    ],
+    "expected_tech_stack": [
       "React",
       "Vite",
       "TypeScript",
@@ -80,8 +158,19 @@
   {
     "id": "lectura-matriculas",
     "category": "ia",
+    "project_id": "PRJ-08",
+    "title": "Reconocimiento Vehicular por Visión Artificial en Accesos",
+    "course_name": "Inteligencia Artificial",
+    "cycle": "8",
+    "semester": "2026-2",
     "evidence_text": "La práctica de visión artificial ejecuta Python con PyTorch y OpenCV. NumPy convierte las imágenes a matrices antes del entrenamiento.",
     "expected_technologies": [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "NumPy"
+    ],
+    "expected_tech_stack": [
       "Python",
       "PyTorch",
       "OpenCV",
@@ -91,8 +180,19 @@
   {
     "id": "rutas-campus",
     "category": "movil",
+    "project_id": "PRJ-09",
+    "title": "Navegación Offline de Pabellones Ciudad Universitaria",
+    "course_name": "Desarrollo de Sistemas Móviles",
+    "cycle": "8",
+    "semester": "2026-2",
     "evidence_text": "build.gradle.kts registra Jetpack Compose y Room. La aplicación Android usa Kotlin y permite consultar los mapas guardados sin conexión.",
     "expected_technologies": [
+      "Jetpack Compose",
+      "Room",
+      "Android",
+      "Kotlin"
+    ],
+    "expected_tech_stack": [
       "Jetpack Compose",
       "Room",
       "Android",
@@ -102,12 +202,470 @@
   {
     "id": "observatorio-metricas",
     "category": "cloud",
+    "project_id": "PRJ-10",
+    "title": "Observabilidad y Telemetría de Microservicios en Clúster",
+    "course_name": "Sistemas Distribuidos",
+    "cycle": "8",
+    "semester": "2026-2",
     "evidence_text": "La instalación de Kubernetes utiliza Helm. Prometheus recoge métricas y Grafana publica los paneles. PostgreSQL almacena el catálogo de servicios.",
     "expected_technologies": [
       "Kubernetes",
       "Helm",
       "Prometheus",
       "Grafana",
+      "PostgreSQL"
+    ],
+    "expected_tech_stack": [
+      "Kubernetes",
+      "Helm",
+      "Prometheus",
+      "Grafana",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "project_id": "PRJ-11",
+    "title": "Portal de Bolsa de Prácticas Preprofesionales FISI",
+    "course_name": "Desarrollo de Sistemas Web",
+    "cycle": "6",
+    "semester": "2026-2",
+    "evidence_text": "Frontend desarrollado en Angular y TypeScript con Bootstrap. El backend REST está implementado en Node.js con Express y conectado a MySQL.",
+    "expected_tech_stack": [
+      "Angular",
+      "TypeScript",
+      "Bootstrap",
+      "Node.js",
+      "Express",
+      "MySQL"
+    ]
+  },
+  {
+    "project_id": "PRJ-12",
+    "title": "Sistema de Gestión de Tutorías y Asesorías Académicas",
+    "course_name": "Taller de Proyectos Web",
+    "cycle": "7",
+    "semester": "2026-2",
+    "evidence_text": "Aplicación full-stack construida con Django, Python y PostgreSQL. Las plantillas reactivas usan Vue.js y el despliegue corre sobre Nginx.",
+    "expected_tech_stack": [
+      "Django",
+      "Python",
+      "PostgreSQL",
+      "Vue.js",
+      "Nginx"
+    ]
+  },
+  {
+    "project_id": "PRJ-13",
+    "title": "Plataforma de Reserva de Canchas y Espacios Deportivos",
+    "course_name": "Desarrollo de Sistemas Web",
+    "cycle": "6",
+    "semester": "2026-2",
+    "evidence_text": "Proyecto en Next.js, React y TypeScript con autenticación y base de datos en Supabase. Se probó MongoDB localmente pero se descartó para producción.",
+    "expected_tech_stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase"
+    ]
+  },
+  {
+    "project_id": "PRJ-14",
+    "title": "API Gateway de Trámites Documentarios Facultativos",
+    "course_name": "Arquitectura de Software",
+    "cycle": "7",
+    "semester": "2026-2",
+    "evidence_text": "Servicios escritos en Python con FastAPI y Pydantic, persistencia en PostgreSQL y documentación OpenAPI. Empaquetado con Docker.",
+    "expected_tech_stack": [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "PostgreSQL",
+      "Docker"
+    ]
+  },
+  {
+    "project_id": "PRJ-15",
+    "title": "Sistema Web de Seguimiento de Egresados UNMSM",
+    "course_name": "Ingeniería Web",
+    "cycle": "7",
+    "semester": "2026-2",
+    "evidence_text": "Backend empresarial en Java 17 con Spring Boot, JPA e Hibernate sobre Oracle Database. Interfaz administrativa en React y Tailwind CSS.",
+    "expected_tech_stack": [
+      "Java",
+      "Spring Boot",
+      "JPA",
+      "Hibernate",
+      "Oracle",
+      "React",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "project_id": "PRJ-16",
+    "title": "Gestor de Eventos y Congresos Estudiantiles",
+    "course_name": "Desarrollo de Sistemas Web",
+    "cycle": "6",
+    "semester": "2026-2",
+    "evidence_text": "Aplicativo web con NestJS, TypeScript y PostgreSQL. El frontend está desplegado en Vercel y utiliza Next.js.",
+    "expected_tech_stack": [
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "Vercel",
+      "Next.js"
+    ]
+  },
+  {
+    "project_id": "PRJ-17",
+    "title": "Sistema de Diagnóstico y Analítica Visual de Retinopatía Diabética",
+    "course_name": "Inteligencia Artificial",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Aplicación web y modelo Deep Learning implementado en Python y PyTorch para clasificación de imágenes médicas, expuesto con FastAPI sobre PostgreSQL.",
+    "expected_tech_stack": [
+      "Python",
+      "PyTorch",
+      "FastAPI",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "project_id": "PRJ-18",
+    "title": "Predicción de Deserción Estudiantil mediante Machine Learning",
+    "course_name": "Minería de Datos",
+    "cycle": "7",
+    "semester": "2026-2",
+    "evidence_text": "Análisis exploratorio en Jupyter con Python, pandas, NumPy y Matplotlib. Modelos entrenados con scikit-learn para identificar riesgo académico.",
+    "expected_tech_stack": [
+      "Jupyter",
+      "Python",
+      "pandas",
+      "NumPy",
+      "Matplotlib",
+      "scikit-learn"
+    ]
+  },
+  {
+    "project_id": "PRJ-19",
+    "title": "Asistente Conversacional RAG para Reglamentos Académicos",
+    "course_name": "Sistemas Inteligentes",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Orquestación de agentes en Python usando LangChain, LangGraph y modelos Gemini. Los vectores se almacenan en PostgreSQL.",
+    "expected_tech_stack": [
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "Gemini",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "project_id": "PRJ-20",
+    "title": "Detector de Uso de EPP en Laboratorios Industriales",
+    "course_name": "Visión Computacional",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Pipeline de inferencia en tiempo real escrito en Python con OpenCV, TensorFlow y Keras. Resultados publicados mediante API Flask.",
+    "expected_tech_stack": [
+      "Python",
+      "OpenCV",
+      "TensorFlow",
+      "Keras",
+      "Flask"
+    ]
+  },
+  {
+    "project_id": "PRJ-21",
+    "title": "Análisis de Sentimientos en Encuestas Docentes",
+    "course_name": "Procesamiento de Lenguaje Natural",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Scripts en Python con pandas, scikit-learn y PyTorch para clasificación de comentarios en español. PySpark no se utilizó en la versión final.",
+    "expected_tech_stack": [
+      "Python",
+      "pandas",
+      "scikit-learn",
+      "PyTorch"
+    ]
+  },
+  {
+    "project_id": "PRJ-22",
+    "title": "Pronóstico de Demanda del Comedor Universitario",
+    "course_name": "Inteligencia de Negocios",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Modelo predictivo en Python con pandas, NumPy y scikit-learn. Los datos históricos se extraen de SQL Server.",
+    "expected_tech_stack": [
+      "Python",
+      "pandas",
+      "NumPy",
+      "scikit-learn",
+      "SQL Server"
+    ]
+  },
+  {
+    "project_id": "PRJ-23",
+    "title": "Data Warehouse Académico y Rendimiento Curricular",
+    "course_name": "Inteligencia de Negocios",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Procesos ETL desarrollados en Python y SQL sobre PostgreSQL. Contenedores administrados con Docker y Linux.",
+    "expected_tech_stack": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "Docker",
+      "Linux"
+    ]
+  },
+  {
+    "project_id": "PRJ-24",
+    "title": "Motor de Recomendación de Electivos de Especialidad",
+    "course_name": "Sistemas Inteligentes",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Servicio implementado en Python, FastAPI y scikit-learn con almacenamiento en MongoDB y caché en Redis.",
+    "expected_tech_stack": [
+      "Python",
+      "FastAPI",
+      "scikit-learn",
+      "MongoDB",
+      "Redis"
+    ]
+  },
+  {
+    "project_id": "PRJ-25",
+    "title": "Clúster de Alta Disponibilidad para Historial Académico",
+    "course_name": "Administración de Base de Datos",
+    "cycle": "6",
+    "semester": "2026-2",
+    "evidence_text": "Replicación maestro-esclavo en PostgreSQL sobre servidores Linux con balanceo Nginx y respaldo automático en Amazon S3.",
+    "expected_tech_stack": [
+      "PostgreSQL",
+      "Linux",
+      "Nginx",
+      "Amazon S3"
+    ]
+  },
+  {
+    "project_id": "PRJ-26",
+    "title": "Plataforma Multi-Tenant de Encuestas Institucionales",
+    "course_name": "Base de Datos II",
+    "cycle": "5",
+    "semester": "2026-2",
+    "evidence_text": "Esquema relacional con políticas RLS en Supabase y PostgreSQL. Backend en Python con FastAPI desplegado en Render.",
+    "expected_tech_stack": [
+      "Supabase",
+      "PostgreSQL",
+      "Python",
+      "FastAPI",
+      "Render"
+    ]
+  },
+  {
+    "project_id": "PRJ-27",
+    "title": "Catálogo Documental de Tesis Digitales FISI",
+    "course_name": "Bases de Datos NoSQL",
+    "cycle": "6",
+    "semester": "2026-2",
+    "evidence_text": "Indexación de metadatos en MongoDB con API en Node.js y Express. Contenerización mediante Docker.",
+    "expected_tech_stack": [
+      "MongoDB",
+      "Node.js",
+      "Express",
+      "Docker"
+    ]
+  },
+  {
+    "project_id": "PRJ-28",
+    "title": "Infraestructura como Código para Entornos de Laboratorio",
+    "course_name": "Computación en la Nube",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Despliegue automatizado en AWS usando Terraform, Docker y pipelines de GitHub Actions sobre instancias Linux.",
+    "expected_tech_stack": [
+      "AWS",
+      "Terraform",
+      "Docker",
+      "GitHub Actions",
+      "Linux"
+    ]
+  },
+  {
+    "project_id": "PRJ-29",
+    "title": "Sistema de Gestión de Inventario Hospitalario Regional",
+    "course_name": "Base de Datos II",
+    "cycle": "5",
+    "semester": "2026-2",
+    "evidence_text": "Base de datos transaccional en MariaDB y Redis para sesiones, con servicios en PHP y Nginx.",
+    "expected_tech_stack": [
+      "MariaDB",
+      "Redis",
+      "PHP",
+      "Nginx"
+    ]
+  },
+  {
+    "project_id": "PRJ-30",
+    "title": "Orquestador de Microservicios en Google Cloud",
+    "course_name": "Computación en la Nube",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Despliegue sobre Google Cloud y Kubernetes utilizando Docker, Terraform y base de datos PostgreSQL.",
+    "expected_tech_stack": [
+      "Google Cloud",
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "project_id": "PRJ-31",
+    "title": "Portal Cloud de Certificados Digitales Verificables",
+    "course_name": "Computación en la Nube",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Servicios desplegados en Azure con C#, ASP.NET Core y SQL Server. Integración continua mediante GitHub Actions.",
+    "expected_tech_stack": [
+      "Azure",
+      "C#",
+      "SQL Server",
+      "GitHub Actions"
+    ]
+  },
+  {
+    "project_id": "PRJ-32",
+    "title": "Almacén Distribuido de Logs y Auditoría de Accesos",
+    "course_name": "Seguridad Informática",
+    "cycle": "7",
+    "semester": "2026-2",
+    "evidence_text": "Ingesta en Python, almacenamiento en DynamoDB y consultas analíticas respaldadas en Amazon S3. Elasticsearch fue descartado por costos.",
+    "expected_tech_stack": [
+      "Python",
+      "DynamoDB",
+      "Amazon S3"
+    ]
+  },
+  {
+    "project_id": "PRJ-33",
+    "title": "Red Mesh P2P de Emergencias sin Internet (Resilia)",
+    "course_name": "Desarrollo de Sistemas Móviles",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Aplicación Android desarrollada en Kotlin con Jetpack Compose y persistencia local Room, sincronizada con backend Python y FastAPI.",
+    "expected_tech_stack": [
+      "Android",
+      "Kotlin",
+      "Jetpack Compose",
+      "Room",
+      "Python",
+      "FastAPI"
+    ]
+  },
+  {
+    "project_id": "PRJ-34",
+    "title": "Sistema Distribuido de Subastas en Tiempo Real",
+    "course_name": "Sistemas Distribuidos",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Nodos concurrentes implementados en Go con almacenamiento en Redis y PostgreSQL, orquestados con Docker.",
+    "expected_tech_stack": [
+      "Go",
+      "Redis",
+      "PostgreSQL",
+      "Docker"
+    ]
+  },
+  {
+    "project_id": "PRJ-35",
+    "title": "App Móvil de Asistencia por Geolocalización en Aula",
+    "course_name": "Desarrollo de Sistemas Móviles",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Cliente móvil multiplataforma en Flutter y Dart conectado a Firestore y Firebase. Swift no fue requerido.",
+    "expected_tech_stack": [
+      "Flutter",
+      "Dart",
+      "Firestore",
+      "Firebase"
+    ]
+  },
+  {
+    "project_id": "PRJ-36",
+    "title": "Motor Distribuido de Procesamiento de Pagos",
+    "course_name": "Sistemas Distribuidos",
+    "cycle": "8",
+    "semester": "2026-2",
+    "evidence_text": "Microservicios escritos en Rust y Go con persistencia en PostgreSQL y caché distribuida en Redis.",
+    "expected_tech_stack": [
+      "Rust",
+      "Go",
+      "PostgreSQL",
+      "Redis"
+    ]
+  },
+  {
+    "project_id": "PRJ-37",
+    "title": "Sistema de Control de Calidad de Software y Pruebas CI",
+    "course_name": "Calidad de Software",
+    "cycle": "7",
+    "semester": "2026-2",
+    "evidence_text": "Backend en Python y FastAPI con pruebas automatizadas en GitHub Actions y contenedores Docker. Control de versiones con Git.",
+    "expected_tech_stack": [
+      "Python",
+      "FastAPI",
+      "GitHub Actions",
+      "Docker",
+      "Git"
+    ]
+  },
+  {
+    "project_id": "PRJ-38",
+    "title": "Estación Meteorológica Inteligente con Telemetría Campus",
+    "course_name": "Sistemas Embebidos e IoT",
+    "cycle": "7",
+    "semester": "2026-2",
+    "evidence_text": "Microcontrolador ESP32 programado en C++ enviando datos por MQTT hacia un servidor Linux con Python y SQLite.",
+    "expected_tech_stack": [
+      "ESP32",
+      "C++",
+      "MQTT",
+      "Linux",
+      "Python",
+      "SQLite"
+    ]
+  },
+  {
+    "project_id": "PRJ-39",
+    "title": "ERP Académico Modular para Gestión de Sílabos",
+    "course_name": "Ingeniería de Software II",
+    "cycle": "6",
+    "semester": "2026-2",
+    "evidence_text": "Aplicación empresarial construida en Java, Spring Boot y PostgreSQL con frontend en Angular y TypeScript.",
+    "expected_tech_stack": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Angular",
+      "TypeScript"
+    ]
+  },
+  {
+    "project_id": "PRJ-40",
+    "title": "Control de Acceso Biométrico y RFID en Laboratorios",
+    "course_name": "Sistemas Embebidos e IoT",
+    "cycle": "7",
+    "semester": "2026-2",
+    "evidence_text": "Dispositivo basado en ESP32 y Arduino en C++ integrado vía MQTT con API en Python, FastAPI y PostgreSQL.",
+    "expected_tech_stack": [
+      "ESP32",
+      "Arduino",
+      "C++",
+      "MQTT",
+      "Python",
+      "FastAPI",
       "PostgreSQL"
     ]
   }
